@@ -1,21 +1,28 @@
-# Oi, sou o guuxtapsico 👋
+<img src="./assets/capa.png" width="100%" alt="guuxtapsico em pixel art, com a cidade à noite e um computador de mesa">
 
-Desenvolvo aplicativos para Windows em **C#** e **Python**, com interface em português.
+Gosto de jogos, hardware e de criar ferramentas pra quem usa o PC. Programo em **C#** e **Python** no Windows. Na web, uso **TypeScript**, **React** e **Node.js**.
 
-## [Pulso](https://github.com/guuxtapsico/Pulso) · Monitor de hardware
+## Meus apps para Windows
 
-<a href="https://github.com/guuxtapsico/Pulso"><img align="right" width="260" src="https://raw.githubusercontent.com/guuxtapsico/Pulso/main/docs/overlay.png" alt="Painel do Pulso com uso da CPU, GPU e memória, temperatura e tensão da GPU"></a>
-
-Acompanhe o FPS, a temperatura da GPU e o uso de memória sem sair do jogo. Escolha quais dados aparecem na tela e use **F8** para mostrar ou ocultar o painel.
-
-[Baixar para Windows x64](https://github.com/guuxtapsico/Pulso/releases/latest) · [Como usar](https://github.com/guuxtapsico/Pulso#como-usar)
-
-<br clear="all">
-
-## Outros aplicativos
-
-| Projeto | O que faz | Acesso |
-| --- | --- | --- |
-| [**DriverLoad**](https://github.com/guuxtapsico/DriverLoad) | Identifica os dispositivos do PC e consulta o Windows Update para encontrar drivers e atualizações do sistema. | [Baixar](https://github.com/guuxtapsico/DriverLoad/releases/latest) |
-| [**GX Limpeza**](https://github.com/guuxtapsico/Limpeza-de-mods-para-FiveM-Gta5) | Lista mods, scripts e efeitos do FiveM e do GTA V para você escolher o que remover. | [Compilar](https://github.com/guuxtapsico/Limpeza-de-mods-para-FiveM-Gta5#como-compilar) |
-| [**Link Converter**](https://github.com/guuxtapsico/link-converter) | Salva vídeos em MP4 ou extrai o áudio em MP3 a partir de um link. | [Baixar](https://github.com/guuxtapsico/link-converter/releases/latest) |
+<table>
+  <tr>
+    <td align="center" width="72"><a href="https://github.com/guuxtapsico/Pulso"><img src="./assets/pulso.png" width="44" alt="Pulso"></a></td>
+    <td><strong><a href="https://github.com/guuxtapsico/Pulso">Pulso</a></strong> &nbsp;·&nbsp; <a href="https://github.com/guuxtapsico/Pulso/releases/latest">Baixar</a><br>
+    Mostra FPS, temperatura e uso de CPU e GPU sem sair do jogo.</td>
+  </tr>
+  <tr>
+    <td align="center" width="72"><a href="https://github.com/guuxtapsico/DriverLoad"><img src="./assets/driverload.png" width="44" alt="DriverLoad"></a></td>
+    <td><strong><a href="https://github.com/guuxtapsico/DriverLoad">DriverLoad</a></strong> &nbsp;·&nbsp; <a href="https://github.com/guuxtapsico/DriverLoad/releases/latest">Baixar</a><br>
+    Encontra e instala drivers e atualizações pelo Windows Update.</td>
+  </tr>
+  <tr>
+    <td align="center" width="72"><a href="https://github.com/guuxtapsico/Limpeza-de-mods-para-FiveM-Gta5"><img src="./assets/limpeza.png" width="44" alt="GX Limpeza"></a></td>
+    <td><strong><a href="https://github.com/guuxtapsico/Limpeza-de-mods-para-FiveM-Gta5">GX Limpeza</a></strong> &nbsp;·&nbsp; <a href="https://github.com/guuxtapsico/Limpeza-de-mods-para-FiveM-Gta5#como-compilar">Como compilar</a><br>
+    Deixa você escolher quais mods e scripts remover do FiveM e do GTA V.</td>
+  </tr>
+  <tr>
+    <td align="center" width="72"><a href="https://github.com/guuxtapsico/link-converter"><img src="./assets/converter.png" width="44" alt="Link Converter"></a></td>
+    <td><strong><a href="https://github.com/guuxtapsico/link-converter">Link Converter</a></strong> &nbsp;·&nbsp; <a href="https://github.com/guuxtapsico/link-converter/releases/latest">Baixar</a><br>
+    Salva vídeos em MP4 ou extrai o áudio em MP3 pelo terminal.</td>
+  </tr>
+</table>
