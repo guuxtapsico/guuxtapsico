@@ -1,6 +1,12 @@
 <img src="./assets/capa.png" width="100%" alt="guuxtapsico em pixel art, com a cidade à noite e um computador de mesa">
 
-Curto jogos e hardware. Desenvolvo em **C#** e **Python** no Windows. Na web, trabalho com **TypeScript**, **React** e **Node.js**.
+Desenvolvo aplicativos para Windows em **C#** e **Python**. Na web, trabalho com **TypeScript**, **React** e **Node.js**.
+
+**Twitter (X)** · [@guuxtapsico](https://twitter.com/guuxtapsico)
+
+<img src="./assets/gx-graphics.png" width="100%" alt="GX GRAPHICS em pixel art, com um carro ao pôr do sol">
+
+O **GX GRAPHICS** é meu projeto de mods gráficos para **GTA V**. Modifico texturas, efeitos visuais **(VFX)** e elementos gráficos **(GFX)** do jogo.
 
 ## Meus apps para Windows
 
