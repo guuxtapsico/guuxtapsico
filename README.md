@@ -23,7 +23,7 @@ O **GX GRAPHICS** é meu projeto de mods gráficos para **GTA V**. Trabalho com 
   </tr>
   <tr>
     <td align="center" width="84"><a href="https://github.com/guuxtapsico/Limpeza-de-mods-para-FiveM-Gta5"><img src="./assets/limpeza.png" width="44" alt="GX Limpeza"></a><br><code>C#</code></td>
-    <td width="768"><strong><a href="https://github.com/guuxtapsico/Limpeza-de-mods-para-FiveM-Gta5">GX Limpeza</a></strong> &nbsp;·&nbsp; <a href="https://github.com/guuxtapsico/Limpeza-de-mods-para-FiveM-Gta5/releases/latest/download/GX-Limpeza.exe">Baixar</a><br>
+    <td width="768"><strong><a href="https://github.com/guuxtapsico/Limpeza-de-mods-para-FiveM-Gta5">GX Limpeza</a></strong> &nbsp;·&nbsp; <a href="https://github.com/guuxtapsico/Limpeza-de-mods-para-FiveM-Gta5/releases/latest">Baixar</a><br>
     Lista os mods e scripts do FiveM e do GTA V pra você escolher o que remover.</td>
   </tr>
   <tr>
