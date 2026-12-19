@@ -6,7 +6,7 @@ Desenvolvo aplicativos para Windows em **C#** e **Python**. Na web, trabalho com
 
 <img src="./assets/gx-graphics.png" width="100%" alt="GX GRAPHICS em pixel art, com um carro ao pôr do sol">
 
-O **GX GRAPHICS** é meu projeto de mods gráficos para **GTA V**. Modifico texturas, efeitos visuais **(VFX)** e elementos gráficos **(GFX)** do jogo.
+O **GX GRAPHICS** é meu projeto de mods gráficos para **GTA V**. Trabalho com modificação de texturas, **VFX**, **GFX** e **shader programming**.
 
 ## Meus apps para Windows
 
