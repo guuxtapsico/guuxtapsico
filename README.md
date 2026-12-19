@@ -6,23 +6,23 @@ Curto jogos e hardware. Desenvolvo em **C#** e **Python** no Windows. Na web, tr
 
 <table>
   <tr>
-    <td align="center" width="72"><a href="https://github.com/guuxtapsico/Pulso"><img src="./assets/pulso.png" width="44" alt="Pulso"></a></td>
-    <td width="780"><strong><a href="https://github.com/guuxtapsico/Pulso">Pulso</a></strong> &nbsp;·&nbsp; <a href="https://github.com/guuxtapsico/Pulso/releases/latest">Baixar</a><br>
+    <td align="center" width="84"><a href="https://github.com/guuxtapsico/Pulso"><img src="./assets/pulso.png" width="44" alt="Pulso"></a><br><code>C#</code></td>
+    <td width="768"><strong><a href="https://github.com/guuxtapsico/Pulso">Pulso</a></strong> &nbsp;·&nbsp; <a href="https://github.com/guuxtapsico/Pulso/releases/latest">Baixar</a><br>
     Mostra FPS, temperatura e uso de CPU e GPU sem sair do jogo.</td>
   </tr>
   <tr>
-    <td align="center" width="72"><a href="https://github.com/guuxtapsico/DriverLoad"><img src="./assets/driverload.png" width="44" alt="DriverLoad"></a></td>
-    <td width="780"><strong><a href="https://github.com/guuxtapsico/DriverLoad">DriverLoad</a></strong> &nbsp;·&nbsp; <a href="https://github.com/guuxtapsico/DriverLoad/releases/latest">Baixar</a><br>
+    <td align="center" width="84"><a href="https://github.com/guuxtapsico/DriverLoad"><img src="./assets/driverload.png" width="44" alt="DriverLoad"></a><br><code>C#</code></td>
+    <td width="768"><strong><a href="https://github.com/guuxtapsico/DriverLoad">DriverLoad</a></strong> &nbsp;·&nbsp; <a href="https://github.com/guuxtapsico/DriverLoad/releases/latest">Baixar</a><br>
     Encontra e instala drivers e atualizações pelo Windows Update.</td>
   </tr>
   <tr>
-    <td align="center" width="72"><a href="https://github.com/guuxtapsico/Limpeza-de-mods-para-FiveM-Gta5"><img src="./assets/limpeza.png" width="44" alt="GX Limpeza"></a></td>
-    <td width="780"><strong><a href="https://github.com/guuxtapsico/Limpeza-de-mods-para-FiveM-Gta5">GX Limpeza</a></strong> &nbsp;·&nbsp; <a href="https://github.com/guuxtapsico/Limpeza-de-mods-para-FiveM-Gta5#como-compilar">Como compilar</a><br>
+    <td align="center" width="84"><a href="https://github.com/guuxtapsico/Limpeza-de-mods-para-FiveM-Gta5"><img src="./assets/limpeza.png" width="44" alt="GX Limpeza"></a><br><code>C#</code></td>
+    <td width="768"><strong><a href="https://github.com/guuxtapsico/Limpeza-de-mods-para-FiveM-Gta5">GX Limpeza</a></strong> &nbsp;·&nbsp; <a href="https://github.com/guuxtapsico/Limpeza-de-mods-para-FiveM-Gta5#como-compilar">Como compilar</a><br>
     Lista os mods e scripts do FiveM e do GTA V pra você escolher o que remover.</td>
   </tr>
   <tr>
-    <td align="center" width="72"><a href="https://github.com/guuxtapsico/link-converter"><img src="./assets/converter.png" width="44" alt="Link Converter"></a></td>
-    <td width="780"><strong><a href="https://github.com/guuxtapsico/link-converter">Link Converter</a></strong> &nbsp;·&nbsp; <a href="https://github.com/guuxtapsico/link-converter/releases/latest">Baixar</a><br>
+    <td align="center" width="84"><a href="https://github.com/guuxtapsico/link-converter"><img src="./assets/converter.png" width="44" alt="Link Converter"></a><br><code>Python</code></td>
+    <td width="768"><strong><a href="https://github.com/guuxtapsico/link-converter">Link Converter</a></strong> &nbsp;·&nbsp; <a href="https://github.com/guuxtapsico/link-converter/releases/latest">Baixar</a><br>
     Salva vídeos em MP4 ou extrai o áudio em MP3 pelo terminal.</td>
   </tr>
 </table>
