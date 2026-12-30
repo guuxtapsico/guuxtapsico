@@ -1,4 +1,4 @@
-<img src="./assets/gx/noite.svg" width="100%" alt="guuxtapsico · Minha mesa em pixel art com a cidade à noite ao fundo">
+<img src="./assets/gx/noite.svg" width="100%" alt="guuxtapsico · Cidade em pixel art com lua branca e um gato no telhado">
 
 <p align="center">
   <a href="#gx-graphics"><img src="./assets/gx/gx.svg" height="42" alt="GX Graphics"></a>
@@ -11,9 +11,9 @@
 Sou o **guuxtapsico**. Crio mods gráficos para **GTA V** e desenvolvo aplicativos para **Windows** e para a web.
 
 <a name="gx-graphics"></a>
-<img src="./assets/gx-graphics.png" width="100%" alt="GX Graphics · Carro na avenida ao pôr do sol">
+<img src="./assets/gx/avenida.svg" width="100%" alt="GX Graphics · Carro na avenida ao pôr do sol">
 
-O **GX GRAPHICS** é meu projeto de mods para GTA V. Nele, edito texturas, programo shaders e trabalho com efeitos visuais (VFX) e gráficos (GFX).
+O **GX GRAPHICS** é meu projeto de mods para GTA V. Escrevo shaders em **HLSL**, edito texturas e crio efeitos visuais para o jogo.
 
 ## Apps para Windows
 
@@ -71,9 +71,26 @@ Cole um link no terminal, escolha vídeo em MP4 ou áudio em MP3 e encontre o ar
 
 ## Stack
 
-**Windows** &nbsp; `C#` `.NET` `WPF` `Python`<br>
-**Web** &nbsp; `TypeScript` `React` `Node.js`<br>
-**GX Graphics** &nbsp; `Texturas` `Shaders` `VFX` `GFX`
+**Shaders e renderização**<br>
+`HLSL` `GLSL` `Direct3D 11` `WebGL 2` `ReShade`
+
+**Mods e criação 3D**<br>
+`Lua` `FiveM` `Blender` `bpy` `VFX` `GFX`
+
+**Windows**<br>
+`C++` `C#` `Rust` `.NET` `WPF` `Win32` `Dear ImGui`
+
+**Interfaces web**<br>
+`TypeScript` `JavaScript` `React` `Next.js` `HTML` `CSS` `Tailwind CSS`
+
+**Serviços e automação**<br>
+`Node.js` `discord.js` `Python` `PowerShell` `FFmpeg`
+
+**Dados**<br>
+`SQL` `PostgreSQL` `SQLite` `Redis` `Drizzle ORM` `Prisma`
+
+**APIs gráficas e ferramentas**<br>
+`DXGI` `Direct2D` `DirectWrite` `Canvas` `CMake` `Git`
 
 <img src="./assets/gx/ponte.svg" width="100%" alt="">
 

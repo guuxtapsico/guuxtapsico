@@ -1,4 +1,4 @@
-<img src="./assets/gx/noite.svg" width="100%" alt="guuxtapsico · My pixel art desk overlooking the city at night">
+<img src="./assets/gx/noite.svg" width="100%" alt="guuxtapsico · Pixel art skyline with a white moon and a cat on a rooftop">
 
 <p align="center">
   <a href="#gx-graphics"><img src="./assets/gx/gx.svg" height="42" alt="GX Graphics"></a>
@@ -11,9 +11,9 @@
 I’m **guuxtapsico**. I make graphics mods for **GTA V** and build apps for **Windows** and the web.
 
 <a name="gx-graphics"></a>
-<img src="./assets/gx-graphics.png" width="100%" alt="GX Graphics · A sunset drive through the city">
+<img src="./assets/gx/avenida.svg" width="100%" alt="GX Graphics · A sunset drive through the city">
 
-**GX GRAPHICS** is my GTA V modding project. I edit textures, write shaders and work on visual effects (VFX) and graphics (GFX).
+**GX GRAPHICS** is my GTA V modding project. I write shaders in **HLSL**, edit textures and create visual effects for the game.
 
 ## Windows apps
 
@@ -71,9 +71,26 @@ Paste a link in the terminal and choose MP4 video or MP3 audio. The file goes st
 
 ## Stack
 
-**Windows** &nbsp; `C#` `.NET` `WPF` `Python`<br>
-**Web** &nbsp; `TypeScript` `React` `Node.js`<br>
-**GX Graphics** &nbsp; `Textures` `Shaders` `VFX` `GFX`
+**Shaders and rendering**<br>
+`HLSL` `GLSL` `Direct3D 11` `WebGL 2` `ReShade`
+
+**Modding and 3D**<br>
+`Lua` `FiveM` `Blender` `bpy` `VFX` `GFX`
+
+**Windows**<br>
+`C++` `C#` `Rust` `.NET` `WPF` `Win32` `Dear ImGui`
+
+**Web interfaces**<br>
+`TypeScript` `JavaScript` `React` `Next.js` `HTML` `CSS` `Tailwind CSS`
+
+**Services and automation**<br>
+`Node.js` `discord.js` `Python` `PowerShell` `FFmpeg`
+
+**Data**<br>
+`SQL` `PostgreSQL` `SQLite` `Redis` `Drizzle ORM` `Prisma`
+
+**Graphics APIs and tooling**<br>
+`DXGI` `Direct2D` `DirectWrite` `Canvas` `CMake` `Git`
 
 <img src="./assets/gx/ponte.svg" width="100%" alt="">
 
