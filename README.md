@@ -1,34 +1,80 @@
-<img src="./assets/capa.png" width="100%" alt="guuxtapsico em pixel art, com a cidade à noite e um computador de mesa">
+<img src="./assets/gx/noite.svg" width="100%" alt="guuxtapsico · Minha mesa em pixel art com a cidade à noite ao fundo">
 
-Desenvolvo aplicativos para Windows em **C#** e **Python**. Na web, trabalho com **TypeScript**, **React** e **Node.js**.
+<p align="center">
+  <a href="#gx-graphics"><img src="./assets/gx/gx.svg" height="42" alt="GX Graphics"></a>
+  <a href="#apps-para-windows"><img src="./assets/gx/apps.svg" height="42" alt="Apps para Windows"></a>
+  <a href="#stack"><img src="./assets/gx/stack.svg" height="42" alt="Stack"></a>
+  <a href="https://x.com/guuxtapsico"><img src="./assets/gx/contato.svg" height="42" alt="Contato no X"></a>
+  <a href="./README.en.md"><img src="./assets/gx/en.svg" height="42" alt="Read in English"></a>
+</p>
 
-**Twitter (X)** · [@guuxtapsico](https://twitter.com/guuxtapsico)
+Sou o **guuxtapsico**. Crio mods gráficos para **GTA V** e desenvolvo aplicativos para **Windows** e para a web.
 
-<img src="./assets/gx-graphics.png" width="100%" alt="GX GRAPHICS em pixel art, com um carro ao pôr do sol">
+<a name="gx-graphics"></a>
+<img src="./assets/gx-graphics.png" width="100%" alt="GX Graphics · Carro na avenida ao pôr do sol">
 
-O **GX GRAPHICS** é meu projeto de mods gráficos para **GTA V**. Trabalho com modificação de texturas, **VFX**, **GFX** e **shader programming**.
+O **GX GRAPHICS** é meu projeto de mods para GTA V. Nele, edito texturas, programo shaders e trabalho com efeitos visuais (VFX) e gráficos (GFX).
 
-## Meus apps para Windows
+## Apps para Windows
 
-<table>
-  <tr>
-    <td align="center" width="84"><a href="https://github.com/guuxtapsico/Pulso"><img src="./assets/pulso.png" width="44" alt="Pulso"></a><br><code>C#</code></td>
-    <td width="768"><strong><a href="https://github.com/guuxtapsico/Pulso">Pulso</a></strong> &nbsp;·&nbsp; <a href="https://github.com/guuxtapsico/Pulso/releases/latest">Baixar</a><br>
-    Mostra FPS, temperatura e uso de CPU e GPU sem sair do jogo.</td>
-  </tr>
-  <tr>
-    <td align="center" width="84"><a href="https://github.com/guuxtapsico/DriverLoad"><img src="./assets/driverload.png" width="44" alt="DriverLoad"></a><br><code>C#</code></td>
-    <td width="768"><strong><a href="https://github.com/guuxtapsico/DriverLoad">DriverLoad</a></strong> &nbsp;·&nbsp; <a href="https://github.com/guuxtapsico/DriverLoad/releases/latest">Baixar</a><br>
-    Encontra e instala drivers e atualizações pelo Windows Update.</td>
-  </tr>
-  <tr>
-    <td align="center" width="84"><a href="https://github.com/guuxtapsico/Limpeza-de-mods-para-FiveM-Gta5"><img src="./assets/limpeza.png" width="44" alt="GX Limpeza"></a><br><code>C#</code></td>
-    <td width="768"><strong><a href="https://github.com/guuxtapsico/Limpeza-de-mods-para-FiveM-Gta5">GX Limpeza</a></strong> &nbsp;·&nbsp; <a href="https://github.com/guuxtapsico/Limpeza-de-mods-para-FiveM-Gta5">Baixar</a><br>
-    Lista os mods e scripts do FiveM e do GTA V pra você escolher o que remover.</td>
-  </tr>
-  <tr>
-    <td align="center" width="84"><a href="https://github.com/guuxtapsico/link-converter"><img src="./assets/converter.png" width="44" alt="Link Converter"></a><br><code>Python</code></td>
-    <td width="768"><strong><a href="https://github.com/guuxtapsico/link-converter">Link Converter</a></strong> &nbsp;·&nbsp; <a href="https://github.com/guuxtapsico/link-converter/releases/latest">Baixar</a><br>
-    Salva vídeos em MP4 ou extrai o áudio em MP3 pelo terminal.</td>
-  </tr>
-</table>
+[<img src="./assets/gx/pulso.svg" width="100%" alt="Pulso">](https://github.com/guuxtapsico/Pulso)
+
+Acompanhe o FPS, o tempo de cada quadro e as temperaturas da CPU e da GPU sem sair do jogo. Use **F8** para mostrar ou esconder o painel.
+
+**[Baixar Pulso](https://github.com/guuxtapsico/Pulso/releases/latest)** · [Código](https://github.com/guuxtapsico/Pulso) · `C#`
+
+<details>
+<summary>Ver o painel do Pulso</summary>
+
+![Leituras de CPU, GPU e memória sobre o jogo](https://raw.githubusercontent.com/guuxtapsico/Pulso/46f13a5dffd4a98e40fa512b27c23675bdf2f32e/docs/overlay.png)
+
+</details>
+
+[<img src="./assets/gx/driverload.svg" width="100%" alt="DriverLoad">](https://github.com/guuxtapsico/DriverLoad)
+
+Confira quais drivers estão instalados e escolha o que atualizar pelo Windows Update. O app também traz recomendações para FiveM e ReShade.
+
+**[Baixar DriverLoad](https://github.com/guuxtapsico/DriverLoad/releases/latest)** · [Código](https://github.com/guuxtapsico/DriverLoad) · `C#`
+
+<details>
+<summary>Ver o DriverLoad com dados de demonstração</summary>
+
+![DriverLoad com um driver ausente e uma atualização disponível](https://raw.githubusercontent.com/guuxtapsico/DriverLoad/10ad232c75b6f6302c25587af9fa2b485eb673d7/docs/driverload.png)
+
+</details>
+
+[<img src="./assets/gx/limpeza.svg" width="100%" alt="GX Limpeza">](https://github.com/guuxtapsico/Limpeza-de-mods-para-FiveM-Gta5)
+
+Encontre mods, scripts e efeitos gráficos no FiveM e no GTA V. Revise a lista e escolha o que remover antes de confirmar a exclusão permanente.
+
+**[Baixar GX Limpeza](https://github.com/guuxtapsico/Limpeza-de-mods-para-FiveM-Gta5/releases/latest)** · [Código](https://github.com/guuxtapsico/Limpeza-de-mods-para-FiveM-Gta5) · `C#`
+
+<details>
+<summary>Ver a seleção de arquivos no GX Limpeza</summary>
+
+![Arquivos de exemplo do FiveM e do GTA V selecionados para revisão](https://raw.githubusercontent.com/guuxtapsico/Limpeza-de-mods-para-FiveM-Gta5/5b5f8b7f729feaa224809064a43c0785ffda7d98/docs/preview.png)
+
+</details>
+
+[<img src="./assets/gx/converter.svg" width="100%" alt="Link Converter">](https://github.com/guuxtapsico/link-converter)
+
+Cole um link no terminal, escolha vídeo em MP4 ou áudio em MP3 e encontre o arquivo na pasta Downloads do Windows.
+
+**[Baixar Link Converter](https://github.com/guuxtapsico/link-converter/releases/latest)** · [Código](https://github.com/guuxtapsico/link-converter) · `Python`
+
+<details>
+<summary>Ver os menus do Link Converter</summary>
+
+![Seleção de formato e progresso do download no terminal](https://raw.githubusercontent.com/guuxtapsico/link-converter/354fab2e870761b8b46e055b9fa78fc86a6cac51/docs/menus.png)
+
+</details>
+
+## Stack
+
+**Windows** &nbsp; `C#` `.NET` `WPF` `Python`<br>
+**Web** &nbsp; `TypeScript` `React` `Node.js`<br>
+**GX Graphics** &nbsp; `Texturas` `Shaders` `VFX` `GFX`
+
+<img src="./assets/gx/ponte.svg" width="100%" alt="">
+
+<p align="center"><a href="https://x.com/guuxtapsico">@guuxtapsico no X</a> &nbsp; · &nbsp; <a href="https://github.com/guuxtapsico?tab=repositories">Repositórios</a> &nbsp; · &nbsp; <a href="./README.en.md">English</a></p>
