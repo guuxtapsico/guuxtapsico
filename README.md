@@ -10,18 +10,19 @@ E aí, eu sou o **guuxtapsico**. Curto mexer nos gráficos do GTA V. Também fa�
   <a href="./README.en.md"><img src="./assets/gx/en.svg" height="42" alt="Read in English"></a>
 </p>
 
-## Meus projetos
-
 <a name="gx-graphics"></a>
+<h1 align="center"><img src="./assets/gx/coroa.svg" width="100%" alt=""><br>Meu maior projeto</h1>
+
 <img src="./assets/gx/avenida.svg" width="100%" alt="GX Graphics · Carro na avenida ao pôr do sol">
 
-Meu maior projeto é o **GX Graphics**, um mod gráfico pra **GTA V e FiveM** que desenvolvo em C++ e HLSL.
+O **GX Graphics** é um mod gráfico pra **GTA V e FiveM** que desenvolvo em C++ e HLSL.
 
 Uma das minhas partes favoritas é o céu. Fiz as **nuvens volumétricas** pra acompanhar o clima e o horário do jogo. Pelo painel, dá pra deixar o céu mais aberto ou bem carregado.
 
 Também trabalho na iluminação dos postes e nas gotas de chuva que escorrem pelos vidros dos carros. Pra quem gosta de tirar fotos no jogo, tem **modo foto** e dá até pra ligar a **aurora boreal**.
 
-### Apps para Windows
+<a name="apps-para-windows"></a>
+<h2 align="center"><img src="./assets/gx/janelas.svg" width="100%" alt=""><br>Apps para Windows</h2>
 
 [<img src="./assets/gx/pulso.svg" width="100%" alt="Pulso">](https://github.com/guuxtapsico/Pulso)
 
@@ -36,7 +37,7 @@ O **Pulso** mostra FPS, tempo de quadro e temperaturas da CPU e da GPU por cima 
 
 </details>
 
----
+<img src="./assets/gx/intervalo.svg" width="100%" alt="">
 
 [<img src="./assets/gx/driverload.svg" width="100%" alt="DriverLoad">](https://github.com/guuxtapsico/DriverLoad)
 
@@ -51,7 +52,7 @@ O **DriverLoad** verifica os drivers do PC e mostra o que dá pra atualizar pelo
 
 </details>
 
----
+<img src="./assets/gx/intervalo.svg" width="100%" alt="">
 
 [<img src="./assets/gx/limpeza.svg" width="100%" alt="GX Limpeza">](https://github.com/guuxtapsico/Limpeza-de-mods-para-FiveM-Gta5)
 
@@ -66,7 +67,7 @@ O **GX Limpeza** encontra mods, scripts e efeitos gráficos no FiveM e no GTA V.
 
 </details>
 
----
+<img src="./assets/gx/intervalo.svg" width="100%" alt="">
 
 [<img src="./assets/gx/converter.svg" width="100%" alt="Link Converter">](https://github.com/guuxtapsico/link-converter)
 
@@ -81,7 +82,8 @@ No **Link Converter**, você cola o link no terminal e escolhe entre vídeo em M
 
 </details>
 
-## Stack
+<a name="stack"></a>
+<h2 align="center"><img src="./assets/gx/camadas.svg" width="100%" alt=""><br>Stack</h2>
 
 | Área | Tecnologias |
 | --- | --- |

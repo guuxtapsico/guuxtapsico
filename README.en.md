@@ -10,18 +10,19 @@ Hey, I’m **guuxtapsico**. I like tinkering with GTA V’s graphics. I also bui
   <a href="./README.md"><img src="./assets/gx/pt.svg" height="42" alt="Ler em português"></a>
 </p>
 
-## My projects
-
 <a name="gx-graphics"></a>
+<h1 align="center"><img src="./assets/gx/coroa.svg" width="100%" alt=""><br>My biggest project</h1>
+
 <img src="./assets/gx/avenida.svg" width="100%" alt="GX Graphics · A sunset drive through the city">
 
-**GX Graphics** is my biggest project. It’s a graphics mod I’m building for **GTA V and FiveM** with C++ and HLSL.
+**GX Graphics** is a graphics mod I’m building for **GTA V and FiveM** with C++ and HLSL.
 
 The sky is one of my favorite parts to work on. The **volumetric clouds** can follow the in-game weather and time of day. You can also use the panel to go from a mostly clear sky to heavy cloud cover.
 
 I also work on details like rain running down car windows and the glow of streetlights at night. If you’re into in-game photography, there’s a **photo mode** and even an option to turn on the **northern lights**.
 
-### Windows apps
+<a name="windows-apps"></a>
+<h2 align="center"><img src="./assets/gx/janelas.svg" width="100%" alt=""><br>Windows apps</h2>
 
 [<img src="./assets/gx/pulso.svg" width="100%" alt="Pulso">](https://github.com/guuxtapsico/Pulso)
 
@@ -36,7 +37,7 @@ I also work on details like rain running down car windows and the glow of street
 
 </details>
 
----
+<img src="./assets/gx/intervalo.svg" width="100%" alt="">
 
 [<img src="./assets/gx/driverload.svg" width="100%" alt="DriverLoad">](https://github.com/guuxtapsico/DriverLoad)
 
@@ -51,7 +52,7 @@ I also work on details like rain running down car windows and the glow of street
 
 </details>
 
----
+<img src="./assets/gx/intervalo.svg" width="100%" alt="">
 
 [<img src="./assets/gx/limpeza.svg" width="100%" alt="GX Limpeza">](https://github.com/guuxtapsico/Limpeza-de-mods-para-FiveM-Gta5)
 
@@ -66,7 +67,7 @@ I also work on details like rain running down car windows and the glow of street
 
 </details>
 
----
+<img src="./assets/gx/intervalo.svg" width="100%" alt="">
 
 [<img src="./assets/gx/converter.svg" width="100%" alt="Link Converter">](https://github.com/guuxtapsico/link-converter)
 
@@ -81,7 +82,8 @@ In **Link Converter**, paste a link in the terminal and choose MP4 video or MP3 
 
 </details>
 
-## Stack
+<a name="stack"></a>
+<h2 align="center"><img src="./assets/gx/camadas.svg" width="100%" alt=""><br>Stack</h2>
 
 | Area | Technologies |
 | --- | --- |
