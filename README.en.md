@@ -1,5 +1,7 @@
 <img src="./assets/gx/noite.svg" width="100%" alt="guuxtapsico · Pixel art skyline with a white moon and a cat on a rooftop">
 
+Hey, I’m **guuxtapsico**. I like tinkering with GTA V’s graphics. I also build websites and make apps for people who play on PC.
+
 <p align="center">
   <a href="#gx-graphics"><img src="./assets/gx/gx.svg" height="42" alt="GX Graphics"></a>
   <a href="#windows-apps"><img src="./assets/gx/apps.svg" height="42" alt="Windows apps"></a>
@@ -8,18 +10,22 @@
   <a href="./README.md"><img src="./assets/gx/pt.svg" height="42" alt="Ler em português"></a>
 </p>
 
-I’m **guuxtapsico**. I make graphics mods for **GTA V** and build apps for **Windows** and the web.
+## My projects
 
 <a name="gx-graphics"></a>
 <img src="./assets/gx/avenida.svg" width="100%" alt="GX Graphics · A sunset drive through the city">
 
-**GX GRAPHICS** is my GTA V modding project. I write shaders in **HLSL**, edit textures and create visual effects for the game.
+**GX Graphics** is my biggest project. It’s a graphics mod I’m building for **GTA V and FiveM** with C++ and HLSL.
 
-## Windows apps
+The sky is one of my favorite parts to work on. The **volumetric clouds** can follow the in-game weather and time of day. You can also use the panel to go from a mostly clear sky to heavy cloud cover.
+
+I also work on details like rain running down car windows and the glow of streetlights at night. If you’re into in-game photography, there’s a **photo mode** and even an option to turn on the **northern lights**.
+
+### Windows apps
 
 [<img src="./assets/gx/pulso.svg" width="100%" alt="Pulso">](https://github.com/guuxtapsico/Pulso)
 
-Track FPS, frame time, and CPU and GPU temperatures while you play. Press **F8** to show or hide the overlay.
+**Pulso** shows FPS, frame time, and CPU and GPU temperatures while you play. Press **F8** to show or hide the overlay.
 
 **[Download Pulso](https://github.com/guuxtapsico/Pulso/releases/latest)** · [Source](https://github.com/guuxtapsico/Pulso) · `C#`
 
@@ -30,9 +36,11 @@ Track FPS, frame time, and CPU and GPU temperatures while you play. Press **F8**
 
 </details>
 
+---
+
 [<img src="./assets/gx/driverload.svg" width="100%" alt="DriverLoad">](https://github.com/guuxtapsico/DriverLoad)
 
-Check installed drivers and choose which updates to install through Windows Update. The app also offers tips for FiveM and ReShade.
+**DriverLoad** checks your installed drivers and finds updates through Windows Update. You choose what to install.
 
 **[Download DriverLoad](https://github.com/guuxtapsico/DriverLoad/releases/latest)** · [Source](https://github.com/guuxtapsico/DriverLoad) · `C#`
 
@@ -43,9 +51,11 @@ Check installed drivers and choose which updates to install through Windows Upda
 
 </details>
 
+---
+
 [<img src="./assets/gx/limpeza.svg" width="100%" alt="GX Limpeza">](https://github.com/guuxtapsico/Limpeza-de-mods-para-FiveM-Gta5)
 
-Find mods, scripts and graphics effects in FiveM and GTA V. Review the list and choose what to remove before confirming permanent deletion.
+**GX Limpeza** finds mods, scripts and graphics effects in FiveM and GTA V. Review the list and choose what to remove before confirming permanent deletion.
 
 **[Download GX Limpeza](https://github.com/guuxtapsico/Limpeza-de-mods-para-FiveM-Gta5/releases/latest)** · [Source](https://github.com/guuxtapsico/Limpeza-de-mods-para-FiveM-Gta5) · `C#`
 
@@ -56,9 +66,11 @@ Find mods, scripts and graphics effects in FiveM and GTA V. Review the list and 
 
 </details>
 
+---
+
 [<img src="./assets/gx/converter.svg" width="100%" alt="Link Converter">](https://github.com/guuxtapsico/link-converter)
 
-Paste a link in the terminal and choose MP4 video or MP3 audio. The file goes straight to your Windows Downloads folder.
+In **Link Converter**, paste a link in the terminal and choose MP4 video or MP3 audio. The file goes straight to your Windows Downloads folder.
 
 **[Download Link Converter](https://github.com/guuxtapsico/link-converter/releases/latest)** · [Source](https://github.com/guuxtapsico/link-converter) · `Python`
 
@@ -71,26 +83,16 @@ Paste a link in the terminal and choose MP4 video or MP3 audio. The file goes st
 
 ## Stack
 
-**Shaders and rendering**<br>
-`HLSL` `GLSL` `Direct3D 11` `WebGL 2` `ReShade`
-
-**Modding and 3D**<br>
-`Lua` `FiveM` `Blender` `bpy` `VFX` `GFX`
-
-**Windows**<br>
-`C++` `C#` `Rust` `.NET` `WPF` `Win32` `Dear ImGui`
-
-**Web interfaces**<br>
-`TypeScript` `JavaScript` `React` `Next.js` `HTML` `CSS` `Tailwind CSS`
-
-**Services and automation**<br>
-`Node.js` `discord.js` `Python` `PowerShell` `FFmpeg`
-
-**Data**<br>
-`SQL` `PostgreSQL` `SQLite` `Redis` `Drizzle ORM` `Prisma`
-
-**Graphics APIs and tooling**<br>
-`DXGI` `Direct2D` `DirectWrite` `Canvas` `CMake` `Git`
+| Area | Technologies |
+| --- | --- |
+| **Shaders and rendering** | `HLSL` `GLSL` `ReShade` |
+| **Modding and 3D** | `Lua` `FiveM` `Blender` `bpy` `VFX` `GFX` |
+| **Graphics APIs** | `Direct3D 11` `DXGI` `Direct2D` `DirectWrite` `WebGL 2` `Canvas` |
+| **Windows** | `C++` `C#` `Rust` `.NET` `WPF` `Win32` `Dear ImGui` |
+| **Web interfaces** | `TypeScript` `JavaScript` `React` `Next.js` `HTML` `CSS` `Tailwind CSS` |
+| **Services and automation** | `Node.js` `discord.js` `Python` `PowerShell` `FFmpeg` |
+| **Data** | `SQL` `PostgreSQL` `SQLite` `Redis` `Drizzle ORM` `Prisma` |
+| **Tools** | `Git` `CMake` |
 
 <img src="./assets/gx/ponte.svg" width="100%" alt="">
 
