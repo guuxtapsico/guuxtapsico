@@ -85,16 +85,26 @@ In **Link Converter**, paste a link in the terminal and choose MP4 video or MP3 
 <a name="stack"></a>
 <h2 align="center"><img src="./assets/gx/camadas.svg" width="100%" alt=""><br>Stack</h2>
 
-| Area | Technologies |
-| --- | --- |
-| **Shaders and rendering** | `HLSL` `GLSL` `ReShade` |
-| **Modding and 3D** | `Lua` `FiveM` `Blender` `bpy` `VFX` `GFX` |
-| **Graphics APIs** | `Direct3D 11` `DXGI` `Direct2D` `DirectWrite` `WebGL 2` `Canvas` |
-| **Windows** | `C++` `C#` `Rust` `.NET` `WPF` `Win32` `Dear ImGui` |
-| **Web interfaces** | `TypeScript` `JavaScript` `React` `Next.js` `HTML` `CSS` `Tailwind CSS` |
-| **Services and automation** | `Node.js` `discord.js` `Python` `PowerShell` `FFmpeg` |
-| **Data** | `SQL` `PostgreSQL` `SQLite` `Redis` `Drizzle ORM` `Prisma` |
-| **Tools** | `Git` `CMake` |
+<p align="center">
+  <img src="./assets/gx/stack-gx.svg" width="408" alt="GX Graphics · HLSL, C++, ReShade, Direct3D 11, DXGI, Dear ImGui">
+  <img src="./assets/gx/stack-mods-en.svg" width="408" alt="Mods and 3D · FiveM, Lua, Blender, bpy, GLSL, WebGL 2, VFX, GFX">
+  <img src="./assets/gx/stack-windows.svg" width="408" alt="Windows · C#, .NET, WPF, Rust, Win32, Direct2D, DirectWrite">
+  <img src="./assets/gx/stack-web.svg" width="408" alt="Web · TypeScript, React, Next.js, Canvas, JavaScript, HTML, CSS, Tailwind CSS">
+  <img src="./assets/gx/stack-dados-en.svg" width="408" alt="Data · PostgreSQL, SQLite, Redis, SQL, Drizzle ORM, Prisma">
+  <img src="./assets/gx/stack-tools-en.svg" width="408" alt="Automation · Python, Node.js, discord.js, PowerShell, FFmpeg, Git, CMake">
+</p>
+
+<details>
+<summary>View technologies as text</summary>
+
+- **GX Graphics** · `HLSL` `C++` `ReShade` `Direct3D 11` `DXGI` `Dear ImGui`
+- **Mods and 3D** · `FiveM` `Lua` `Blender` `bpy` `GLSL` `WebGL 2` `VFX` `GFX`
+- **Windows** · `C#` `.NET` `WPF` `Rust` `Win32` `Direct2D` `DirectWrite`
+- **Web** · `TypeScript` `React` `Next.js` `Canvas` `JavaScript` `HTML` `CSS` `Tailwind CSS`
+- **Data** · `PostgreSQL` `SQLite` `Redis` `SQL` `Drizzle ORM` `Prisma`
+- **Automation** · `Python` `Node.js` `discord.js` `PowerShell` `FFmpeg` `Git` `CMake`
+
+</details>
 
 <img src="./assets/gx/ponte.svg" width="100%" alt="">
 
