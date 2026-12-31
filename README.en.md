@@ -2,11 +2,7 @@
 
 ## About me
 
-My name is **Gustavo**, better known as **guuxtapsico**. I spend most of my time building graphics mods and tools for **GTA V**.
-
-I love learning by doing, and I’m fascinated by automation. Whenever I catch myself doing the same thing over and over, I start wondering how I could get it done in one click.
-
-That’s how a lot of my personal projects start. I build the tools I wish I had, both for everyday tasks and for working on my mods.
+My name is **Gustavo**, better known as **Gustavo Psico**. My love of gaming is what got me into programming. I’ve been making graphics mods for **GTA V** for quite a while now. As I tested my mods, I started building tools I wished I had, like an overlay to monitor PC performance without leaving the game and an app to find and remove mods. That’s how I got hooked on automating everyday tasks. GTA is still where a lot of my ideas come from, but I want to explore other areas too. Here on GitHub, I share both my modding projects and the tools I build to make my daily routine a little easier.
 
 <p align="center">
   <a href="#gx-graphics"><img src="./assets/gx/gx.svg" height="42" alt="GX Graphics"></a>
@@ -27,10 +23,22 @@ I built a **ReShade** add-on that integrates my shaders into the game’s **Dire
 
 ### What I built for GX Graphics
 
+#### Sky and water
+
 - **Volumetric clouds** — I modeled how light travels through clouds and how cloud cover changes with the weather and time of day.
-- **Water** — I wrote shaders that use depth to determine water color and the slope of each wave to calculate reflections.
 - **Northern lights** — I created an aurora effect for the night sky with adjustable color and intensity.
+- **Water** — I wrote shaders that use depth to determine water color and the slope of each wave to calculate reflections.
+
+#### Light, shadows and reflections
+
+- **Ambient occlusion (SSAO + SSIL)** — I integrated contact shading and indirect lighting to add depth to corners and places where objects meet.
+- **Global illumination (SSGI)** — I used light and color from the visible scene to simulate light bouncing between surfaces.
+- **Reflections (SSR)** — I used scene depth to trace real-time reflections in puddles and on other wet surfaces.
+- **Convolution Bloom** — I implemented FFT-based convolution to simulate how a lens spreads the glow of headlights and streetlights.
 - **Street lighting** — I isolated streetlights so I could change their color and intensity independently of the rest of the scene.
+
+#### Characters and photography
+
 - **Characters** — I modified skin and face shaders to control brightness, contrast, saturation and skin tone.
 - **Photo mode** — I built an in-game studio lighting system with up to five lights that can be positioned around the character.
 

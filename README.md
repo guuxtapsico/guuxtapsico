@@ -2,11 +2,7 @@
 
 ## Sobre mim
 
-Meu nome é **Gustavo**, mais conhecido como **guuxtapsico**. Passo boa parte do meu tempo criando mods gráficos e ferramentas pro **GTA V**, que é meu foco principal.
-
-Gosto de aprender na prática e sou fascinado por automação. Quando me pego repetindo uma tarefa, já começo a pensar em como resolver aquilo com um clique.
-
-É assim que nascem muitos dos meus projetos pessoais. Crio as ferramentas que eu mesmo queria ter, tanto pra facilitar o dia a dia quanto pra trabalhar nos meus mods.
+Meu nome é **Gustavo**, mais conhecido como **Gustavo Psico**. Sempre gostei de jogar, e foi daí que veio minha vontade de aprender a programar. Já faz um bom tempo que crio mods gráficos pro **GTA V**. Entre um teste e outro, fui criando as ferramentas que me faziam falta, como um painel pra acompanhar o desempenho do PC sem sair do jogo e um app pra encontrar e remover mods. Foi assim que peguei gosto por automatizar tarefas do dia a dia. O GTA continua sendo minha base, mas quero ir além dele. Aqui no GitHub, compartilho tanto os projetos que nasceram do meu trabalho com o jogo quanto as ferramentas que faço pra facilitar minha rotina.
 
 <p align="center">
   <a href="#gx-graphics"><img src="./assets/gx/gx.svg" height="42" alt="GX Graphics"></a>
@@ -27,10 +23,22 @@ Criei um addon pro **ReShade** que integra meus shaders à renderização do jog
 
 ### O que desenvolvi no GX Graphics
 
+#### Céu e água
+
 - **Nuvens volumétricas** — Programei como a luz atravessa as nuvens e como elas cobrem o céu conforme o clima e a hora do dia.
-- **Água** — Escrevi shaders que calculam a cor da água pela profundidade e os reflexos pela inclinação das ondas.
 - **Aurora boreal** — Criei um efeito de luz no céu noturno com cor e intensidade variáveis.
+- **Água** — Escrevi shaders que calculam a cor da água pela profundidade e os reflexos pela inclinação das ondas.
+
+#### Luz, sombra e reflexos
+
+- **Oclusão de ambiente (SSAO + SSIL)** — Integrei sombras de contato e iluminação indireta pra dar profundidade aos cantos e às áreas onde os objetos se encontram.
+- **Iluminação global (SSGI)** — Usei a luz e as cores visíveis na tela pra simular como a luz rebate de uma superfície na outra.
+- **Reflexos (SSR)** — Usei a profundidade da cena pra traçar reflexos em tempo real nas poças e em outras superfícies molhadas.
+- **Convolution Bloom** — Implementei uma convolução por FFT pra simular como uma lente espalha o brilho de faróis e postes.
 - **Iluminação urbana** — Separei a iluminação dos postes do restante da cena pra controlar a cor e a intensidade da luz nas ruas.
+
+#### Personagens e fotografia
+
 - **Personagens** — Adaptei os shaders de pele e rosto pra ajustar o brilho, o contraste, a saturação e o bronzeado do personagem.
 - **Modo foto** — Montei um estúdio virtual dentro do jogo com até cinco luzes posicionáveis ao redor do personagem.
 
