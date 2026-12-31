@@ -1,6 +1,12 @@
 <img src="./assets/gx/noite.svg" width="100%" alt="guuxtapsico · Pixel art skyline with a white moon and a cat on a rooftop">
 
-Hey, I’m **guuxtapsico**. I like tinkering with GTA V’s graphics. I also build websites and make apps for people who play on PC.
+## About me
+
+My name is **Gustavo**, better known as **Gusta Psico**. I spend most of my time building graphics mods and tools for **GTA V**.
+
+I love learning by doing, and I’m fascinated by automation. Whenever I catch myself doing the same thing over and over, I start wondering how I could get it done in one click.
+
+That’s how a lot of my personal projects start. I build the tools I wish I had, both for everyday tasks and for working on my mods.
 
 <p align="center">
   <a href="#gx-graphics"><img src="./assets/gx/gx.svg" height="42" alt="GX Graphics"></a>

@@ -1,6 +1,12 @@
 <img src="./assets/gx/noite.svg" width="100%" alt="guuxtapsico · Cidade em pixel art com lua branca e um gato no telhado">
 
-E aí, eu sou o **guuxtapsico**. Curto mexer nos gráficos do GTA V. Também faço sites e crio apps pra quem joga no PC.
+## Sobre mim
+
+Meu nome é **Gustavo**, mais conhecido como **Gusta Psico**. Passo boa parte do meu tempo criando mods gráficos e ferramentas pro **GTA V**, que é meu foco principal.
+
+Gosto de aprender na prática e sou fascinado por automação. Quando me pego repetindo uma tarefa, já começo a pensar em como resolver aquilo com um clique.
+
+É assim que nascem muitos dos meus projetos pessoais. Crio as ferramentas que eu mesmo queria ter, tanto pra facilitar o dia a dia quanto pra trabalhar nos meus mods.
 
 <p align="center">
   <a href="#gx-graphics"><img src="./assets/gx/gx.svg" height="42" alt="GX Graphics"></a>
