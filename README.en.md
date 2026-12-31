@@ -2,7 +2,7 @@
 
 ## About me
 
-My name is **Gustavo**, better known as **Gustavo Psico**. My love of gaming is what got me into programming. I’ve been making graphics mods for **GTA V** for quite a while now. As I tested my mods, I started building tools I wished I had, like an overlay to monitor PC performance without leaving the game and an app to find and remove mods. That’s how I got hooked on automating everyday tasks. GTA is still where a lot of my ideas come from, but I want to explore other areas too. Here on GitHub, I share both my modding projects and the tools I build to make my daily routine a little easier.
+My name is **Gustavo**. My love of gaming is what got me into programming. I’ve been making graphics mods for **GTA V** for quite a while now. As I tested my mods, I started building tools I wished I had, like an overlay to monitor PC performance without leaving the game and an app to find and remove mods. That’s how I got hooked on automating everyday tasks. GTA is still where a lot of my ideas come from, but I want to explore other areas too. Here on GitHub, I share both my modding projects and the tools I build to make my daily routine a little easier.
 
 <p align="center">
   <a href="#gx-graphics"><img src="./assets/gx/gx.svg" height="42" alt="GX Graphics"></a>

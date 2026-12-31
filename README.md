@@ -2,7 +2,7 @@
 
 ## Sobre mim
 
-Meu nome é **Gustavo**, mais conhecido como **Gustavo Psico**. Sempre gostei de jogar, e foi daí que veio minha vontade de aprender a programar. Já faz um bom tempo que crio mods gráficos pro **GTA V**. Entre um teste e outro, fui criando as ferramentas que me faziam falta, como um painel pra acompanhar o desempenho do PC sem sair do jogo e um app pra encontrar e remover mods. Foi assim que peguei gosto por automatizar tarefas do dia a dia. O GTA continua sendo minha base, mas quero ir além dele. Aqui no GitHub, compartilho tanto os projetos que nasceram do meu trabalho com o jogo quanto as ferramentas que faço pra facilitar minha rotina.
+Meu nome é **Gustavo**. Sempre gostei de jogar, e foi daí que veio minha vontade de aprender a programar. Já faz um bom tempo que crio mods gráficos pro **GTA V**. Entre um teste e outro, fui criando as ferramentas que me faziam falta, como um painel pra acompanhar o desempenho do PC sem sair do jogo e um app pra encontrar e remover mods. Foi assim que peguei gosto por automatizar tarefas do dia a dia. O GTA continua sendo minha base, mas quero ir além dele. Aqui no GitHub, compartilho tanto os projetos que nasceram do meu trabalho com o jogo quanto as ferramentas que faço pra facilitar minha rotina.
 
 <p align="center">
   <a href="#gx-graphics"><img src="./assets/gx/gx.svg" height="42" alt="GX Graphics"></a>
