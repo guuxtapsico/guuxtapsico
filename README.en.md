@@ -23,16 +23,16 @@ That’s how a lot of my personal projects start. I build the tools I wish I had
 
 **GX Graphics** is a graphics mod I’m building for **GTA V and FiveM** with C++ and HLSL.
 
-**Volumetric clouds** are one of my favorite parts of GX. They can follow the in-game weather and time of day, and you can go from a clear sky to heavy cloud cover.
+I built a **ReShade** add-on that integrates my shaders into the game’s **Direct3D 11** rendering pipeline. It lets me replace existing effects and create new ones from scratch.
 
-I also built the **water** effects entirely with shaders. The color changes with depth, and the waves affect how light reflects off the surface.
+### What I built for GX Graphics
 
-### What you can adjust in the panel
-
-- **Northern lights** — choose the color and intensity of the aurora.
-- **Streetlights** — change the color and brightness of the lights along the streets.
-- **Character** — tweak brightness, contrast, saturation and how tanned your character looks.
-- **Photo mode** — position up to five studio lights around your character.
+- **Volumetric clouds** — I modeled how light travels through clouds and how cloud cover changes with the weather and time of day.
+- **Water** — I wrote shaders that use depth to determine water color and the slope of each wave to calculate reflections.
+- **Northern lights** — I created an aurora effect for the night sky with adjustable color and intensity.
+- **Street lighting** — I isolated streetlights so I could change their color and intensity independently of the rest of the scene.
+- **Characters** — I modified skin and face shaders to control brightness, contrast, saturation and skin tone.
+- **Photo mode** — I built an in-game studio lighting system with up to five lights that can be positioned around the character.
 
 <a name="windows-apps"></a>
 <h2 align="center"><img src="./assets/gx/janelas.svg" width="100%" alt=""><br>Windows apps</h2>

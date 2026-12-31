@@ -23,16 +23,16 @@ Gosto de aprender na prática e sou fascinado por automação. Quando me pego re
 
 O **GX Graphics** é um mod gráfico pra **GTA V e FiveM** que desenvolvo em C++ e HLSL.
 
-As **nuvens volumétricas** são uma das minhas partes favoritas do GX. Elas podem acompanhar o clima e o horário do jogo, e dá pra escolher entre um céu mais aberto ou bem carregado.
+Criei um addon pro **ReShade** que integra meus shaders à renderização do jogo via **Direct3D 11**. Com ele, consigo substituir efeitos do GTA e criar outros do zero.
 
-Também fiz o visual da **água** inteiramente com shaders. A cor varia com a profundidade e os reflexos acompanham o movimento das ondas.
+### O que desenvolvi no GX Graphics
 
-### O que dá pra ajustar no painel
-
-- **Aurora boreal** — escolha a cor e a intensidade das luzes no céu.
-- **Postes de luz** — mude a cor e a intensidade da iluminação das ruas.
-- **Personagem** — ajuste o brilho, o contraste, a saturação e o tom de bronzeado da pele.
-- **Modo foto** — posicione até cinco luzes de estúdio ao redor do personagem.
+- **Nuvens volumétricas** — Programei como a luz atravessa as nuvens e como elas cobrem o céu conforme o clima e a hora do dia.
+- **Água** — Escrevi shaders que calculam a cor da água pela profundidade e os reflexos pela inclinação das ondas.
+- **Aurora boreal** — Criei um efeito de luz no céu noturno com cor e intensidade variáveis.
+- **Iluminação urbana** — Separei a iluminação dos postes do restante da cena pra controlar a cor e a intensidade da luz nas ruas.
+- **Personagens** — Adaptei os shaders de pele e rosto pra ajustar o brilho, o contraste, a saturação e o bronzeado do personagem.
+- **Modo foto** — Montei um estúdio virtual dentro do jogo com até cinco luzes posicionáveis ao redor do personagem.
 
 <a name="apps-para-windows"></a>
 <h2 align="center"><img src="./assets/gx/janelas.svg" width="100%" alt=""><br>Apps para Windows</h2>
