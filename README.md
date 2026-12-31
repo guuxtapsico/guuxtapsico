@@ -2,7 +2,7 @@
 
 ## Sobre mim
 
-Meu nome é **Gustavo**, mais conhecido como **Gusta Psico**. Passo boa parte do meu tempo criando mods gráficos e ferramentas pro **GTA V**, que é meu foco principal.
+Meu nome é **Gustavo**, mais conhecido como **guuxtapsico**. Passo boa parte do meu tempo criando mods gráficos e ferramentas pro **GTA V**, que é meu foco principal.
 
 Gosto de aprender na prática e sou fascinado por automação. Quando me pego repetindo uma tarefa, já começo a pensar em como resolver aquilo com um clique.
 
@@ -23,9 +23,16 @@ Gosto de aprender na prática e sou fascinado por automação. Quando me pego re
 
 O **GX Graphics** é um mod gráfico pra **GTA V e FiveM** que desenvolvo em C++ e HLSL.
 
-Uma das minhas partes favoritas é o céu. Fiz as **nuvens volumétricas** pra acompanhar o clima e o horário do jogo. Pelo painel, dá pra deixar o céu mais aberto ou bem carregado.
+As **nuvens volumétricas** são uma das minhas partes favoritas do GX. Elas podem acompanhar o clima e o horário do jogo, e dá pra escolher entre um céu mais aberto ou bem carregado.
 
-Também trabalho na iluminação dos postes e nas gotas de chuva que escorrem pelos vidros dos carros. Pra quem gosta de tirar fotos no jogo, tem **modo foto** e dá até pra ligar a **aurora boreal**.
+Também fiz o visual da **água** inteiramente com shaders. A cor varia com a profundidade e os reflexos acompanham o movimento das ondas.
+
+### O que dá pra ajustar no painel
+
+- **Aurora boreal** — escolha a cor e a intensidade das luzes no céu.
+- **Postes de luz** — mude a cor e a intensidade da iluminação das ruas.
+- **Personagem** — ajuste o brilho, o contraste, a saturação e o tom de bronzeado da pele.
+- **Modo foto** — posicione até cinco luzes de estúdio ao redor do personagem.
 
 <a name="apps-para-windows"></a>
 <h2 align="center"><img src="./assets/gx/janelas.svg" width="100%" alt=""><br>Apps para Windows</h2>

@@ -2,7 +2,7 @@
 
 ## About me
 
-My name is **Gustavo**, better known as **Gusta Psico**. I spend most of my time building graphics mods and tools for **GTA V**.
+My name is **Gustavo**, better known as **guuxtapsico**. I spend most of my time building graphics mods and tools for **GTA V**.
 
 I love learning by doing, and I’m fascinated by automation. Whenever I catch myself doing the same thing over and over, I start wondering how I could get it done in one click.
 
@@ -23,9 +23,16 @@ That’s how a lot of my personal projects start. I build the tools I wish I had
 
 **GX Graphics** is a graphics mod I’m building for **GTA V and FiveM** with C++ and HLSL.
 
-The sky is one of my favorite parts to work on. The **volumetric clouds** can follow the in-game weather and time of day. You can also use the panel to go from a mostly clear sky to heavy cloud cover.
+**Volumetric clouds** are one of my favorite parts of GX. They can follow the in-game weather and time of day, and you can go from a clear sky to heavy cloud cover.
 
-I also work on details like rain running down car windows and the glow of streetlights at night. If you’re into in-game photography, there’s a **photo mode** and even an option to turn on the **northern lights**.
+I also built the **water** effects entirely with shaders. The color changes with depth, and the waves affect how light reflects off the surface.
+
+### What you can adjust in the panel
+
+- **Northern lights** — choose the color and intensity of the aurora.
+- **Streetlights** — change the color and brightness of the lights along the streets.
+- **Character** — tweak brightness, contrast, saturation and how tanned your character looks.
+- **Photo mode** — position up to five studio lights around your character.
 
 <a name="windows-apps"></a>
 <h2 align="center"><img src="./assets/gx/janelas.svg" width="100%" alt=""><br>Windows apps</h2>
